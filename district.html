@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>District Diagnostics - Zomato Expansion Analyser</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="district-header">
+            <div class="header-content">
+                <h1 id="district-name" class="district-title">Loading...</h1>
+                <p id="state-name" class="state-name">Loading...</p>
+                <span id="rank-badge" class="rank-badge">Rank #</span>
+            </div>
+            <div class="metric-cards">
+                <div class="metric-card">
+                    <h3>Total Colleges</h3>
+                    <p id="total-colleges" class="metric-value">-</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Total Students</h3>
+                    <p id="total-students" class="metric-value">-</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Hostel Students</h3>
+                    <p id="hostel-students" class="metric-value">-</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="district-main">
+            <section class="section">
+                <h2>Why This District</h2>
+                <p id="why-summary" class="summary-text">Loading analysis...</p>
+            </section>
+
+            <section class="section">
+                <h2>College Breakdown</h2>
+                <div class="chart-container">
+                    <canvas id="college-chart"></canvas>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Demand Analysis</h2>
+                <div class="demand-analysis">
+                    <div class="demand-metric">
+                        <h3>Hostel Percentage</h3>
+                        <div class="percentage-display">
+                            <span id="hostel-percentage" class="percentage-value">-</span>
+                            <span class="percentage-label">%</span>
+                        </div>
+                    </div>
+                    <div class="demand-metric">
+                        <h3>Demand Score</h3>
+                        <div class="demand-score">
+                            <span id="demand-score" class="score-value">-</span>
+                            <span class="score-max">/ 100</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Delivery Feasibility</h2>
+                <div id="feasibility-analysis" class="feasibility-content">
+                    <p>Loading feasibility analysis...</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Financial Snapshot</h2>
+                <div class="financial-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Value</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Orders per day</td>
+                                <td id="orders-per-day">-</td>
+                            </tr>
+                            <tr>
+                                <td>Avg order value</td>
+                                <td>Rs 130</td>
+                            </tr>
+                            <tr>
+                                <td>Gross monthly revenue</td>
+                                <td id="gross-revenue">-</td>
+                            </tr>
+                            <tr>
+                                <td>Platform commission (25%)</td>
+                                <td id="platform-commission">-</td>
+                            </tr>
+                            <tr>
+                                <td>Cloud kitchen cost</td>
+                                <td>Rs 85,000/month</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Net monthly profit</strong></td>
+                                <td id="net-profit"><strong>-</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Breakeven period</strong></td>
+                                <td id="breakeven"><strong>-</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Recommendation Verdict</h2>
+                <div id="recommendation" class="recommendation">
+                    <div class="verdict-card">
+                        <span id="verdict-text" class="verdict-text">Loading...</span>
+                        <span id="verdict-reason" class="verdict-reason"></span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <a href="index.html" class="back-link">← Back to Map</a>
+        </footer>
+    </div>
+
+    <script src="js/district.js"></script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+/* Design System */
+:root {
+    --primary-color: #E23744;
+    --secondary-color: #F5A623;
+    --tertiary-color: #F7D488;
+    --background-color: #FFFFFF;
+    --card-background: #F8F8F8;
+    --text-primary: #1C1C1C;
+    --text-secondary: #717171;
+    --border-color: #E8E8E8;
+    --success-color: #28A745;
+    --warning-color: #F5A623;
+    --muted-color: #6C757D;
+    --border-radius: 8px;
+    --font-family: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+/* Header Styles */
+.header {
+    background-color: var(--background-color);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.header-title {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Map Styles */
+.main {
+    position: relative;
+    height: 100vh;
+    padding-top: 60px;
+}
+
+#map {
+    height: 100%;
+    width: 100%;
+}
+
+.legend {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    max-width: 200px;
+}
+
+.legend h4 {
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 0.8rem;
+}
+
+.legend-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+/* District Page Styles */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: var(--background-color);
+    min-height: 100vh;
+}
+
+.district-header {
+    background-color: var(--card-background);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.header-content {
+    margin-bottom: 1.5rem;
+}
+
+.district-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.state-name {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.rank-badge {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.metric-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.metric-card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.metric-card h3 {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.metric-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+/* Section Styles */
+.section {
+    background-color: var(--card-background);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+.summary-text {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+}
+
+/* Chart Styles */
+.chart-container {
+    position: relative;
+    height: 300px;
+    margin-top: 1rem;
+}
+
+/* Demand Analysis */
+.demand-analysis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.demand-metric h3 {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.percentage-display {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+}
+
+.percentage-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.percentage-label {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+}
+
+.demand-score {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+}
+
+.score-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+.score-max {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+}
+
+/* Feasibility Analysis */
+.feasibility-content {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--primary-color);
+}
+
+.feasibility-content p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Financial Table */
+.financial-table {
+    overflow-x: auto;
+}
+
+.financial-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.financial-table th,
+.financial-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.financial-table th {
+    background-color: var(--card-background);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.financial-table tr:last-child td {
+    border-bottom: none;
+}
+
+.financial-table td strong {
+    color: var(--primary-color);
+}
+
+/* Recommendation */
+.recommendation {
+    text-align: center;
+}
+
+.verdict-card {
+    display: inline-block;
+    padding: 2rem 3rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.verdict-text {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.verdict-reason {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.verdict-card.expand {
+    background-color: #D4EDDA;
+    border: 2px solid var(--success-color);
+}
+
+.verdict-card.expand .verdict-text {
+    color: var(--success-color);
+}
+
+.verdict-card.pilot {
+    background-color: #FFF3CD;
+    border: 2px solid var(--warning-color);
+}
+
+.verdict-card.pilot .verdict-text {
+    color: var(--warning-color);
+}
+
+.verdict-card.monitor {
+    background-color: #F8F9FA;
+    border: 2px solid var(--muted-color);
+}
+
+.verdict-card.monitor .verdict-text {
+    color: var(--muted-color);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+.back-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .district-header {
+        padding: 1.5rem;
+    }
+    
+    .section {
+        padding: 1.5rem;
+    }
+    
+    .district-title {
+        font-size: 1.5rem;
+    }
+    
+    .metric-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .demand-analysis {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .legend {
+        bottom: 10px;
+        left: 10px;
+        max-width: 150px;
+        padding: 10px;
+    }
+    
+    .legend h4 {
+        font-size: 0.8rem;
+    }
+    
+    .legend-item {
+        font-size: 0.7rem;
+    }
+}
+
+/* Leaflet Popup Styles */
+.leaflet-popup-content-wrapper {
+    border-radius: var(--border-radius);
+}
+
+.leaflet-popup-content {
+    font-family: var(--font-family);
+    margin: 0;
+    min-width: 200px;
+}
+
+.popup-content {
+    padding: 10px;
+}
+
+.popup-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.popup-info {
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.popup-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.popup-button:hover {
+    background-color: #C91F28;
+}
